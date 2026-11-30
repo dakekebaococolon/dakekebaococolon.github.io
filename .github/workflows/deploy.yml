@@ -84,6 +84,10 @@ jobs:
           cache: "npm"
       - name: Install JS deps 📦
         run: npm ci
+      - name: Validate site configuration
+        run: |
+          npm run lint:prettier
+          bundle exec al-folio upgrade audit --no-fail
       - name: Update _config.yml ⚙️
         uses: fjogeleit/yaml-update-action@dffe9a5223d84653c13374032382f6bb5de8e5ef # v0.17.0
         with:
@@ -97,6 +101,11 @@ jobs:
           pip3 install --upgrade nbconvert
           export JEKYLL_ENV=production
           bundle exec jekyll build
+          test -s _site/index.html
+          test -s _site/research/index.html
+          test -s _site/publications/index.html
+          test -s _site/cv/index.html
+          grep -q 'Shuyi' _site/index.html
       - name: Purge unused CSS 🧹
         run: |
           npm install -g purgecss
