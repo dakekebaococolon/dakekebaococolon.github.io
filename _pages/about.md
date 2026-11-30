@@ -1,11 +1,11 @@
 ---
 layout: about
-title: about
+title: About
 permalink: /
 subtitle: Ph.D. Student in Computer Science and Engineering, University of Connecticut
 profile:
   align: right
-  image: null
+  image: shuyi-liao.jpg
   image_circular: false
 selected_papers: false
 social: true
@@ -19,14 +19,14 @@ I am a Ph.D. student in Computer Science and Engineering at the University of Co
 
 Previously, I earned a master's degree in financial technology at the University of Hong Kong and a bachelor's degree in network engineering at South China University of Technology.
 
-### research interests
+### Research Interests
 
 - AI-assisted network validation and automated testing
 - Programmable data planes and distributed systems
 - Agentic AI, multi-agent systems, and trustworthy AI
 - Secure edge-cloud systems and collaborative perception
 
-### recent highlights
+### Recent Highlights
 
 - **2026:** IEEE ICNP Student Travel Grant.
 - **2026:** First-author research on secure edge-assisted vehicular collaboration at IEEE MASS.
